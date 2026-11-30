@@ -1,0 +1,10 @@
+Q1:
+
+test_coefficients_are_used: checks that grades are multiplied by their coefficients and rounded to two decimals.
+
+test_invalid_values_are_rejected: checks that invalid grades like negative numbers, values over 20, strings or None raise a ValueError
+
+if >= was changed to > in module_status, test_pass_mark_is_inclusive would fail because a grade of 10 would be marked as "not validated" 
+
+Q2:
+
