@@ -8,3 +8,6 @@ if >= was changed to > in module_status, test_pass_mark_is_inclusive would fail 
 
 Q2:
 
+without quotes, YAML treats 3.10 as a decimal number and drops the trailing zero turning it to 3.1. 
+
+GitHub actions would then fail trying to install Python 3.1 instead of Python 3.10 
